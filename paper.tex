@@ -1,0 +1,145 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[hmargin=26mm,top=23mm,bottom=24mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,fontspec,unicode-math,microtype}
+\usepackage[hidelinks]{hyperref}
+\setmainfont{Times New Roman}\setmathfont{texgyretermes-math.otf}
+\setlength{\parskip}{6bp}\setlength{\parindent}{1.15em}\setlength{\emergencystretch}{2em}
+\raggedbottom\widowpenalty=6500\clubpenalty=6500\AtBeginDocument{\fontsize{12bp}{19bp}\selectfont}
+\newtheorem{theorem}{Theorem}\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\Z}{\mathbb Z}\newcommand{\N}{\mathbb N}\newcommand{\F}{\mathbb F}
+\newcommand{\Zh}{\widehat{\mathbb Z}}\newcommand{\HD}{\dim_{\rm H}}\newcommand{\PD}{\dim_{\rm P}}
+\newcommand{\av}{\operatorname{av}}\newcommand{\lcm}{\operatorname{lcm}}
+\hypersetup{pdftitle={The dimensions of computable copies of the profinite integers},pdfauthor={Zirun Nie},pdflang={en}}
+\begin{document}
+\begin{center}
+{\fontsize{19bp}{23bp}\selectfont\bfseries The dimensions of computable copies of the profinite integers\par}
+\vspace{6pt}{\large Zirun Nie\par}{\small Qiuzhen College, Tsinghua University\par}\vspace{3pt}6 December 2026
+\end{center}
+\noindent\textbf{Abstract.}
+Equip the profinite integers and their finite powers with the normalized metric from the intersection of all open subgroups of index at most $n$. For every closed subgroup of $\Zh^d$, its Hausdorff and packing dimensions are the lower and upper averages of its ranks modulo successive primes, divided by $d$. All contributions from higher prime powers disappear in these two limits, uniformly in the subgroup. The effective joint spectrum is exactly the ordered pairs consisting of a left-$\Sigma^0_2$ lower endpoint and a left-$\Pi^0_2$ upper endpoint. Every pair already occurs for the image of a computable injective endomorphism of $\Zh$, with a computable inverse on its image. Two such images with complementary dimension pairs can be chosen to have full sum and the same fixed zero-dimensional intersection. This settles the variant of Nies's dimension question requiring computable topological generators for the subgroup as well as for the ambient group.
+
+\noindent\textit{Keywords.} Profinite integers, Hausdorff dimension, packing dimension, intersection filtration, computable subgroups, asymptotic density.
+
+\section{How small can a copy of the whole group be?}
+Multiplication by a nonzero ordinary integer in $\Zh$ gives an open subgroup. It still occupies a positive fraction of every sufficiently fine finite quotient, and its dimension is one. A profinite integer can behave differently: at each prime independently it may multiply by $1$ or by $p$. No coordinate map then has a kernel. Nevertheless the image of the resulting injection can have Hausdorff and packing dimension zero. Choosing which primes to contract prescribes both dimensions.
+
+Nies asked which Hausdorff dimensions of computable subgroups remain possible when the ambient profinite group is topologically finitely generated \cite[Problem 16]{workshop}. Ferudun \cite{ferudun} proved in October 2026 that the full set of left-$\Sigma^0_2$ values occurs in a two-generated pro-$p$ lamplighter for several filtrations. His witnesses are computable closed subgroups, and he explicitly distinguished the case where the witnessing subgroups themselves have finitely many computable topological generators. We address that latter requirement for profinite groups. Both groups in our rank-one construction have a single computable topological generator; the ambient group, its filtration, and the isomorphism type of the subgroup can all be fixed in advance. The construction uses infinitely many different primes.
+
+Write $p_1<p_2<\cdots$ for the prime numbers. Fix $d\ge1$ and let $G=\Zh^d$, with its additive group structure. For $n\ge1$ let
+\[
+ L_n=\lcm(1,\ldots,n),\qquad U_n=L_nG,\qquad M_n=[G:U_n]=L_n^d .
+\]
+For distinct $x,y$ put $\delta(x,y)=M_n^{-1}$, where $n$ is the last index at which $x-y\in U_n$. The initial quotient is trivial. Repeated levels can be kept or removed. This is the inverse-system metric of Mayordomo and Nies \cite[Section 3]{mn}; the normalization gives $\HD G=\PD G=1$. Our dimensions are extrinsic dimensions in this metric, including when the subgroup and the ambient group are abstractly isomorphic.
+
+The filtration has an intrinsic characterization. Every open subgroup of index $m\le n$ contains $mG$ and hence $L_nG$. Conversely, intersect the kernels of the individual coordinate maps $G\to\Z/m\Z$ for $1\le m\le n$. Their intersection is precisely $L_nG$, and each such kernel has index $m$. Thus $U_n$ is the intersection of \emph{all} open subgroups of index at most $n$. The corresponding intersection-growth calculation for free abelian groups appears in Biringer, Bou-Rabee, Kassabov and Matucci \cite{bbkm}.
+
+\begin{theorem}\label{rank}
+For every closed subgroup $H\le\Zh^d$, set
+\[
+ r_p(H)=\dim_{\F_p}\operatorname{im}\bigl(H\longrightarrow(\Z/p\Z)^d\bigr).
+\]
+Then
+\[
+ \HD H=\liminf_{k\to\infty}\frac{1}{dk}\sum_{i=1}^k r_{p_i}(H),
+ \qquad
+ \PD H=\limsup_{k\to\infty}\frac{1}{dk}\sum_{i=1}^k r_{p_i}(H).
+\]
+In fact $\log[H:H\cap U_n]/\log M_n$ differs from the average at $k=\pi(n)$ by a quantity tending to zero uniformly over all $H$.
+\end{theorem}
+
+To state the effective consequence, call a subgroup computable in this presentation if its finite images modulo $L_n$ are uniformly computable finite sets. This agrees with computability of its pruned inverse-system tree with its branching supplied. A computable element is specified by an algorithm for its residue modulo any positive integer. A real is left-$\Sigma^0_2$ or left-$\Pi^0_2$ according to the arithmetical complexity of its strict lower rational cut.
+
+\begin{theorem}\label{spectrum}
+The pairs $(\HD H,\PD H)$ for computable closed $H\le\Zh^d$ are precisely
+\[
+ \{(a,b):0\le a\le b\le1,\quad
+       a\text{ is left-}\Sigma^0_2,\quad b\text{ is left-}\Pi^0_2\}.
+\]
+Every pair occurs for a computably isomorphic copy of $\Zh^d$ generated topologically by $d$ explicitly computable elements once a computable set of the required densities is given. In particular, already for $d=1$ the same list applies with both ambient group and witnessing subgroup generated by one computable element.
+\end{theorem}
+
+\section{Counting finite images}
+For a closed subgroup $H$, put $h_n=|H\bmod L_n|=[H:H\cap U_n]$. Its cosets modulo $U_n$ are the nonempty cylinders at level $n$ in the pruned tree of $H$. Each such cylinder splits into the same number of cylinders at the next level: translation by an element of $H$ carries any one cylinder onto any other. Therefore the homogeneous-tree dimension formulas in \cite[Sections 2--3]{mn} apply. In the present filtration they give
+\begin{equation}\label{tree}
+ \HD H=\liminf_n\frac{\log h_n}{\log M_n},\qquad
+ \PD H=\limsup_n\frac{\log h_n}{\log M_n}.
+\end{equation}
+For clarity about radii, a radius between two successive cylinder scales can use the numerator of one level and the denominator of the preceding level in the upper box count. Here $L_{n+1}/L_n$ is $1$ or a prime divisor of $n+1$, so that $\log M_{n+1}-\log M_n\le d\log(n+1)$. The prime number theorem gives $\log L_n\sim n$. Consecutive positive logarithmic scales therefore have ratio tending to one. This justifies the simultaneous indexing in \eqref{tree}, also after deleting repeated levels. Uniform Haar measure on $H$ gives each nonempty level-$n$ cylinder mass $1/h_n$, which is the corresponding mass bound for the lower limit.
+
+Write $\psi(n)=\sum_{p^j\le n}\log p=\log L_n$, $\vartheta(n)=\sum_{p\le n}\log p$, and use $\pi(n)$ for the number of primes at most $n$. Put $a_p=\lfloor\log_p n\rfloor$ for $p\le n$. Chinese remaindering yields
+\begin{equation}\label{crt}
+ h_n=\prod_{p\le n}|H\bmod p^{a_p}|.
+\end{equation}
+Indeed, choose any element of $H$ giving the desired residue at each prime power separately. Multiply these elements by integer coefficients equal to one at the chosen prime power and zero at the others, and add them. The sum lies in $H$ and realizes all the residues at once.
+
+\begin{lemma}\label{higher}
+For every $H$ and $n\ge2$,
+\[
+ 0\le\log h_n-\sum_{p\le n}r_p(H)\log p
+       \le d\,(\psi(n)-\vartheta(n)).
+\]
+\end{lemma}
+\begin{proof}
+The first image of $H$ modulo $p$ has size $p^{r_p(H)}$. The map from an image modulo $p^{j+1}$ to its image modulo $p^j$ is onto and has kernel contained in a copy of $(\Z/p\Z)^d$. Each later layer therefore adds between zero and $d\log p$ to its log size. Sum over the layers $2\le j\le a_p$ and use \eqref{crt}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{rank}]
+By the prime number theorem,
+\[
+ \psi(n)\sim\vartheta(n)\sim\pi(n)\log n\sim n .
+\]
+Lemma~\ref{higher} therefore replaces $\log h_n$ by the prime-weighted first-layer sum with error $o(dn)$ uniformly in $H$. To remove the weights observe that
+\[
+ 0\le\sum_{p\le n}r_p(H)(\log n-\log p)
+      \le d\,\bigl(\pi(n)\log n-\vartheta(n)\bigr)=o(dn).
+\]
+Divide by $d\psi(n)$ and replace $\pi(n)\log n/\psi(n)$ by its limit $1$; the unweighted averages are bounded by $1$. This establishes the uniform approximation. Every positive integer occurs as $\pi(n)$, so its lower and upper limits give exactly the two limits in \eqref{tree}.
+\end{proof}
+
+\section{Computable copies with a prescribed dimension pair}
+For a set $S\subseteq\{1,2,\ldots\}$ define an element $u_S$ of $\Zh=\prod_p\Z_p$ by
+\[
+ (u_S)_{p_i}=
+ \begin{cases}1&i\in S,\\ p_i&i\notin S.\end{cases}
+ \qquad H_S=u_S G .
+\]
+Multiplication by $u_S$ is injective, since each $\Z_p$ is an integral domain and its multiplier is nonzero. Its image is closed by compactness. Reduction modulo $p_i$ has full rank $d$ when $i\in S$, and rank zero otherwise. Hence Theorem~\ref{rank} gives precisely the lower and upper ordinary densities of $S$ for the Hausdorff and packing dimensions of $H_S$.
+
+If $S$ is computable, factor any requested modulus into prime powers, decide the finitely many memberships, and combine the required coordinates by the Chinese remainder theorem. This computes the multiplier, its finite images, and the $d$ topological generators $u_S e_1,\ldots,u_S e_d$. To invert a multiplication by $p$ on its image modulo $p^k$, read the input modulo $p^{k+1}$, take its representative divisible by $p$, and divide by $p$. Coordinates with multiplier $1$ require no division. This gives an effective inverse on the image even when its ambient metric dimension is zero.
+
+\begin{proof}[Proof of Theorem~\ref{spectrum}]
+For a computable $H$, the integers $r_{p_i}(H)$ are uniformly computable: reduce its known finite image at level $p_i$ further modulo $p_i$ and compute the dimension there. Form a computable set of ordinary integers in successive blocks of length $d$, using the first $r_{p_i}(H)$ positions of block $i$. Its densities at block ends are exactly the averages in Theorem~\ref{rank}; moving within a block has vanishing effect on the density. Downey, Jockusch and Schupp identify the joint lower and upper densities of computable sets as exactly the pairs asserted in the theorem \cite[Corollary 5.5]{djs}. This proves the upper constraint, including when the two endpoints agree. For the converse take a computable $S$ having the two prescribed densities from that same result and apply the multiplication construction above.
+\end{proof}
+
+The finite-image upper constraint also holds for every subgroup topologically generated by an arbitrary finite tuple of computable elements. To compute its image in a finite quotient, compute the residues of the tuple and close this finite subset under the group operations. Thus in this setting supplying topological generators never enlarges the spectrum, and the special witnesses above attain all of it.
+
+\section{Complementary copies}
+The images of two complementary prime choices have particularly simple intersections. Define $J=\prod_p p\Z_p^d$. Multiplication by the element which is $p$ at every $p$ identifies $G$ computably with $J$, and $r_p(J)=0$ for every $p$. Both dimensions of $J$ vanish.
+
+\begin{corollary}
+For every pair $(a,b)$ in Theorem~\ref{spectrum}, there are two computably isomorphic copies $H,K$ of $G$ inside $G$ with
+\[
+\begin{gathered}
+H+K=G,\qquad H\cap K=J,\\
+(\HD H,\PD H)=(a,b),\qquad
+(\HD K,\PD K)=(1-b,1-a).
+\end{gathered}
+\]
+\end{corollary}
+\begin{proof}
+Take $H=H_S$ and $K=H_{\N_{>0}\setminus S}$. At each prime one factor is $\Z_p^d$ and one is $p\Z_p^d$. Intersections and sums can be taken coordinatewise because these two groups are full products of their prescribed coordinates. The complementary lower and upper densities give the last pair.
+\end{proof}
+
+For example choose a computable $S$ with lower density zero and upper density one, by using alternating occupied and empty blocks each much longer than all the preceding blocks together. Then $H$ and $K$ both have Hausdorff dimension zero and packing dimension one, their sum is all of $G$, and their intersection has both dimensions zero. All three subgroups are copies of the same topological group. The difference is visible in the first residue field at each prime. Deeper powers govern finer arithmetic information about a closed subgroup but contribute a uniformly vanishing fraction of its logarithmic size in this filtration.
+
+\noindent\textbf{Acknowledgment.} Astra, an OpenAI system, developed the prime-rank construction, checked the related literature and prepared the mathematical draft in collaboration with the author.
+
+\begin{thebibliography}{9}
+\bibitem{workshop} G.~Barmpalias et al., \emph{Open problems in computability theory and descriptive set theory}, 2025, A.~Nies's Problem~16. \href{https://arxiv.org/pdf/2507.03972#page=6}{arXiv:2507.03972}.
+\bibitem{ferudun} A.~Ferudun, \emph{Hausdorff dimensions of computable closed subgroups of finitely generated profinite groups}, EulerSolve preprint AMR-150-0035, 18 October 2026. \href{https://eulersolve.org/papers/amr-150-0035/}{Paper and scope statement}.
+\bibitem{mn} E.~Mayordomo and A.~Nies, \emph{Fractal dimensions and profinite groups}, 2025, Sections~2--3. \href{https://arxiv.org/abs/2502.09995}{arXiv:2502.09995}.
+\bibitem{djs} R.~G.~Downey, C.~G.~Jockusch, Jr., and P.~E.~Schupp, \emph{Asymptotic density and computably enumerable sets}, J.~Math.\ Log.\ \textbf{13} (2013), 1350005. \href{https://arxiv.org/abs/1307.0040}{arXiv:1307.0040}.
+\bibitem{bbkm} I.~Biringer, K.~Bou-Rabee, M.~Kassabov and F.~Matucci, \emph{Intersection growth in groups}, \href{https://arxiv.org/abs/1309.7993}{arXiv:1309.7993}.
+\end{thebibliography}
+\end{document}

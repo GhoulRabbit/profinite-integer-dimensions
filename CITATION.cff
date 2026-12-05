@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this preprint when referring to the result."
+type: generic
+title: "The dimensions of computable copies of the profinite integers"
+authors:
+  - family-names: "Nie"
+    given-names: "Zirun"
+version: "1.0"
+date-released: "2026-12-06"
+url: "https://ghoulrabbit.github.io/profinite-integer-dimensions/"
+repository-code: "https://github.com/GhoulRabbit/profinite-integer-dimensions"
