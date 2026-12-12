@@ -1,0 +1,138 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+All local modules rebuilt in an empty object directory.
+Dependency and toolchain pins are in lakefile.toml and lean-toolchain.
+Compiler option: -DwarningAsError=true
+
+SpecAverage.lean  SHA-256 9235194edb2c99c6df6916e307adbbaa357a86e908f54ea4925c0cc6356595fd
+  DensitySpectrum.vol_zero [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.vol_next [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.fold_mono [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.fold_nonneg [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.vol_nonneg [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.vol_pos [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.vol_inc [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.vol_rec [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.vol_one [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.vol_identity [Classical.choice, Quot.sound, propext]
+SpecCarry.lean  SHA-256 125e1d3780c842a462af19566a961715e982bb47a15a34f0f5062affbcade9d9
+  DensitySpectrum.total_diff [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.carry_lo [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.carry_hi [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.carry_block [Classical.choice, Quot.sound, propext]
+SpecChange.lean  SHA-256 8e4977aee337a335f8acef474bb2edfcffc5b22bb6bd591c5eb1b34972cec1b7
+  DensitySpectrum.onto_at_top [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.repeats [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.vanishing [Classical.choice, Quot.sound, propext]
+SpecCompare.lean  SHA-256 999dfc3554e958ed30a49e410d036076e54f2ae4ffde9ae83d61b59a194aab34
+  DensitySpectrum.mean_cancel [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.rank_estimate [Classical.choice, Quot.sound, propext]
+SpecDepth.lean  SHA-256 60606af4a244e6e3ed0b715a335d911400605e5ddd41d1149d860ce1eca2246d
+  DensitySpectrum.raises [Quot.sound, propext]
+  DensitySpectrum.shift_regular [Quot.sound, propext]
+  DensitySpectrum.regular_ab [propext]
+SpecEdge.lean  SHA-256 8f167a7ffadad5c651cb5f9497e26baa899408ddeabb1ffb265dfe5d07bde97a
+  DensitySpectrum.edge_zero [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.layer_unit [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.layer_low [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.layer_high [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.block_fit [Classical.choice, Quot.sound, propext]
+SpecEndpoints.lean  SHA-256 3140a01945d703334fe53eb50d5d206f9104bb2eeb68529933ff8dbda8e87a7c
+  DensitySpectrum.lower_bound [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.upper_bound [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.along [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.smooth_ends [Classical.choice, Quot.sound, propext]
+SpecEven.lean  SHA-256 2c892df93287ba60a47948f9d08a2602740120b7a27d061dc4f086ac0b8e0ccb
+  DensitySpectrum.even_count [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.even_error [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.even_mass [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.early [Classical.choice, Quot.sound, propext]
+SpecGrid.lean  SHA-256 36810a71888a904233185eda8a415bb1bcad87caac77ba9210a63d3b1d34c429
+  DensitySpectrum.active_shifts [Quot.sound, propext]
+  DensitySpectrum.xz_comm [Quot.sound, propext]
+SpecLimits.lean  SHA-256 e3133475b57b69eb375c75d2172b5a890382e8afa24006419a67d5128798b316
+  DensitySpectrum.bounds [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.pass_upper [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.pass_lower [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.same_ends [Classical.choice, Quot.sound, propext]
+SpecMain.lean  SHA-256 f5c88568b5056d62c08e7d1aa4e0d3a6016efecbe4ca1836494e21b98db986f1
+  DensitySpectrum.realization [Classical.choice, Quot.sound, propext]
+SpecNormalize.lean  SHA-256 e765fd0b42491272b6aeaae1af3952bd2f71835b73dda5d05a505b5fee38a543
+  DensitySpectrum.half_ends [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.half_eventual [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.parity_pos [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.share_unit [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.share_error [Classical.choice, Quot.sound, propext]
+SpecOrigin.lean  SHA-256 467b4ec92f555ef5c7959bd46e95e6da957872266c8b06846ee92efa6c3c8546
+  DensitySpectrum.head_next [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.from_root [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.first_cross [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.via_middle [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.from_origin [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.exact_cost [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.reach_trans []
+SpecOverlap.lean  SHA-256 f4337fdc74e944a819477b20b0ced5a07fb4c103bf14e82836e3f638f1d28bb7
+  DensitySpectrum.shift_index [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.isolated [Quot.sound, propext]
+SpecPad.lean  SHA-256 19adc6be094c6bf11a17f91014057511b0d5c583ab1db21c99e3dc532011bd43
+  DensitySpectrum.thick_bits [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.total_next [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.total_picks [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.no_odd [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.pick_binary [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.pick_error [Classical.choice, Quot.sound, propext]
+SpecPrime.lean  SHA-256 21d71da3b2d123c95fc1ba70cd754f53c383647b46cd808f876d572c2f3298b8
+  DensitySpectrum.uniform_error [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.prime_rank_formula [Classical.choice, Quot.sound, propext]
+SpecProduce.lean  SHA-256 c1d1b776b74ffc17238b32a25329e024567812ef1d9374c621e3e515332b3f9f
+  DensitySpectrum.reach_deep [Quot.sound, propext]
+  DensitySpectrum.no_leak [Quot.sound, propext]
+  DensitySpectrum.reach_loop [Quot.sound, propext]
+  DensitySpectrum.from_seed [Classical.choice, Quot.sound, propext]
+SpecPulse.lean  SHA-256 7e334746ab2e31cec93503664bf6b85ae0b6d84c03acbdb1930e3ace038e5da9
+  DensitySpectrum.moveX [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.runX [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.moveZ [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.runZ [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.moveA [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.runA [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.moveB [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.runB [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.pulse_eq [Classical.choice, Quot.sound, propext]
+SpecRemainder.lean  SHA-256 cb0c35d350bd672e2dd533dbea46cbd20019979e49052ff793ac249c87ca4a13
+  DensitySpectrum.index_error [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.index_limit [Classical.choice, Quot.sound, propext]
+SpecSelect.lean  SHA-256 b4b4c40b3b335230576fb13cbf169de9becebd8503fc201304a51fc611e584f4
+  DensitySpectrum.seed_support [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.wait_first [Quot.sound, propext]
+  DensitySpectrum.wait_middle [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.select [Classical.choice, Quot.sound, propext]
+SpecSmooth.lean  SHA-256 17cb597b0376f7084c3ed62168f979aff81795121ce840663d3457c52b537d0f
+  DensitySpectrum.smooth_lo [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.smooth_hi [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.edge_ratio [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.charge [Classical.choice, Quot.sound, propext]
+SpecStretch.lean  SHA-256 1c97928467d6a77e46d5b6dc426fc50ae565850ba41873b859a7c9cd47ba932b
+  DensitySpectrum.wall_inc [Quot.sound, propext]
+  DensitySpectrum.wall_growth [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.wall_cost [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.reaches [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.phase_end [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.phase_lower [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.phase_exact [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.stretch [Classical.choice, Quot.sound, propext]
+SpecTransfer.lean  SHA-256 e988a59ad39c01b73d98e5377e184dabfcec2e934ac0ef9c0e0362b700c0423b
+  DensitySpectrum.chosen_bounds [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.transfer [Classical.choice, Quot.sound, propext]
+SpecWalls.lean  SHA-256 0f72e4d0b6534bffd180195fc0f7bf2521fa0cacd005c086e3f427a4ecf02b9a
+  DensitySpectrum.half_unit [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.stream_tail [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.low_slope [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.high_slope [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.stretch_blocks [Classical.choice, Quot.sound, propext]
+SpecWeight.lean  SHA-256 9b4d9d770e9998783dc11eb4203b460c30fcda1b02b909c7bf3267fd2f613503
+  DensitySpectrum.total_bound [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.upper_error [Classical.choice, Quot.sound, propext]
+  DensitySpectrum.mean_unit [Classical.choice, Quot.sound, propext]
+
+25 local modules passed.
+Exit status 0.
