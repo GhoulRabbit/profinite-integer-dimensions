@@ -14,23 +14,40 @@
 \begin{document}
 \begin{center}
 {\fontsize{19bp}{23bp}\selectfont\bfseries The dimensions of computable copies of the profinite integers\par}
-\vspace{6pt}{\large Zirun Nie\par}{\small Qiuzhen College, Tsinghua University\par}\vspace{3pt}6 December 2026
+\vspace{6pt}{\large Zirun Nie\par}{\small Qiuzhen College, Tsinghua University\par}\vspace{3pt}Version 2, 13 December 2026\quad (first posted 6 December 2026)
 \end{center}
 \noindent\textbf{Abstract.}
-Equip the profinite integers and their finite powers with the normalized metric from the intersection of all open subgroups of index at most $n$. For every closed subgroup of $\Zh^d$, its Hausdorff and packing dimensions are the lower and upper averages of its ranks modulo successive primes, divided by $d$. All contributions from higher prime powers disappear in these two limits, uniformly in the subgroup. The effective joint spectrum is exactly the ordered pairs consisting of a left-$\Sigma^0_2$ lower endpoint and a left-$\Pi^0_2$ upper endpoint. Every pair already occurs for the image of a computable injective endomorphism of $\Zh$, with a computable inverse on its image. Two such images with complementary dimension pairs can be chosen to have full sum and the same fixed zero-dimensional intersection. This settles the variant of Nies's dimension question requiring computable topological generators for the subgroup as well as for the ambient group.
+Which extrinsic dimensions can occur if both a profinite group and its subgroup have finite lists of computable topological generators? For the profinite integers with the intersection filtration, the Hausdorff and packing dimensions of a closed subgroup are the lower and upper averages of its ranks modulo the primes. Every effective dimension pair occurs for a computably isomorphic copy of the whole group. We also give a construction at a single prime. For each $p$ there is one computable finitely generated soluble pro-$p$ group in which two computable generators realize every admissible pair, simultaneously for the lower $p$-series and the Jennings--Zassenhaus series. The first generator is fixed and has finite order. Without computability restrictions the pairs fill the closed triangle. In this group all procyclic subgroups have both dimensions zero.
 
-\noindent\textit{Keywords.} Profinite integers, Hausdorff dimension, packing dimension, intersection filtration, computable subgroups, asymptotic density.
+\section{Finite generation and two dimension spectra}
+Multiplication by an ordinary nonzero integer in $\Zh$ gives an open subgroup of dimension one. A profinite integer can multiply by $p$ at every prime $p$. Each coordinate map is still injective, yet its image in the first residue field vanishes. In the metric obtained by intersecting the open subgroups of bounded index, the image of this injection has dimension zero. Selecting the primes at which this happens controls the lower and upper rates of growth independently, subject to their order.
 
-\section{How small can a copy of the whole group be?}
-Multiplication by a nonzero ordinary integer in $\Zh$ gives an open subgroup. It still occupies a positive fraction of every sufficiently fine finite quotient, and its dimension is one. A profinite integer can behave differently: at each prime independently it may multiply by $1$ or by $p$. No coordinate map then has a kernel. Nevertheless the image of the resulting injection can have Hausdorff and packing dimension zero. Choosing which primes to contract prescribes both dimensions.
+Nies asked which Hausdorff dimensions of computable subgroups occur with a topologically finitely generated computable profinite ambient group \cite[Problem~16]{workshop}. For the given inverse-system metric and computable closed subgroups, Ferudun \cite{ferudun} obtained all left-$\Sigma^0_2$ values in a two-generated pro-$p$ lamplighter for several filtrations. His formulation singles out the further requirement that the subgroup itself have finitely many computable topological generators. We impose that requirement throughout the realization part of the paper.
 
-Nies asked which Hausdorff dimensions of computable subgroups remain possible when the ambient profinite group is topologically finitely generated \cite[Problem 16]{workshop}. Ferudun \cite{ferudun} proved in October 2026 that the full set of left-$\Sigma^0_2$ values occurs in a two-generated pro-$p$ lamplighter for several filtrations. His witnesses are computable closed subgroups, and he explicitly distinguished the case where the witnessing subgroups themselves have finitely many computable topological generators. We address that latter requirement for profinite groups. Both groups in our rank-one construction have a single computable topological generator; the ambient group, its filtration, and the isomorphism type of the subgroup can all be fixed in advance. The construction uses infinitely many different primes.
+For a decreasing sequence $T_1=G,T_2,\ldots$ of open normal subgroups with trivial intersection, put $M_n=[G:T_n]$. Give $x\ne y$ distance $M_n^{-1}$ for the last $n$ with $x^{-1}y\in T_n$. Dimensions below are taken in this ambient metric. A computable presentation here gives the finite quotient tables and bonding maps uniformly. An element is computable if its projections are computable uniformly in the level, and a closed subgroup is computable if its images are uniformly computable finite sets. From finitely many computable topological generators we obtain the latter by closing a finite list under the group operations at each level.
 
-Write $p_1<p_2<\cdots$ for the prime numbers. Fix $d\ge1$ and let $G=\Zh^d$, with its additive group structure. For $n\ge1$ let
+Call a real left-$\Sigma^0_2$ or left-$\Pi^0_2$ according to the complexity of its strict lower rational cut. Write
+\[
+ \mathcal E=\{(a,b):0\le a\le b\le1,\ 
+       a\text{ is left-}\Sigma^0_2,\ b\text{ is left-}\Pi^0_2\}.
+\]
+The following result uses a single prime and two characteristic filtrations. We take all subgroups generated in a profinite group to be closed, including power and commutator subgroups.
+
+\begin{theorem}\label{single}
+For every prime $p$ there is a computable soluble pro-$p$ group $W$ with seven computable topological generators and a fixed element $t$ of finite order among them. Both its lower $p$-series and its Jennings--Zassenhaus series are computable. For each $(a,b)\in\mathcal E$ there is a computable $w$ in $W$ such that
+\[
+ \big(\HD\langle t,w\rangle,\PD\langle t,w\rangle\big)=(a,b)
+\]
+for both series. The two series give the same pair on each closed subgroup of $W$. Their common list on computable closed subgroups is exactly $\mathcal E$. With arbitrary $w$ the simultaneous list is every $0\le a\le b\le1$. Every procyclic subgroup has pair $(0,0)$ for both series.
+\end{theorem}
+
+Fariña-Asategui, Garaialde Ocaña and Uria-Albizuri \cite[Theorems B, D and F]{fgu} establish full bounded Hausdorff spectra for regular branch groups in the level filtration, give explicit constructions in iterated wreath products, and treat the lower $2$-series and dimension series of the closure of the first Grigorchuk group. Our construction uses a soluble group at every prime. Its essential feature is that a fixed pair of operations can read any one of countably many bits in a single vector. A cyclic permutation then reduces the number of subgroup generators to two while preserving the relative weights of the selected coordinates.
+
+The first construction needs very little group theory. It even fixes the topological isomorphism type of the subgroup. Write $p_1<p_2<\cdots$ for the prime numbers. Fix $d\ge1$ and let $G=\Zh^d$, with its additive group structure. For $n\ge1$ let
 \[
  L_n=\lcm(1,\ldots,n),\qquad U_n=L_nG,\qquad M_n=[G:U_n]=L_n^d .
 \]
-For distinct $x,y$ put $\delta(x,y)=M_n^{-1}$, where $n$ is the last index at which $x-y\in U_n$. The initial quotient is trivial. Repeated levels can be kept or removed. This is the inverse-system metric of Mayordomo and Nies \cite[Section 3]{mn}; the normalization gives $\HD G=\PD G=1$. Our dimensions are extrinsic dimensions in this metric, including when the subgroup and the ambient group are abstractly isomorphic.
+With $T_n=U_n$, this gives the metric above, normalized by $\HD G=\PD G=1$. Repeated levels may be removed.
 
 The filtration has an intrinsic characterization. Every open subgroup of index $m\le n$ contains $mG$ and hence $L_nG$. Conversely, intersect the kernels of the individual coordinate maps $G\to\Z/m\Z$ for $1\le m\le n$. Their intersection is precisely $L_nG$, and each such kernel has index $m$. Thus $U_n$ is the intersection of \emph{all} open subgroups of index at most $n$. The corresponding intersection-growth calculation for free abelian groups appears in Biringer, Bou-Rabee, Kassabov and Matucci \cite{bbkm}.
 
@@ -48,14 +65,10 @@ Then
 In fact $\log[H:H\cap U_n]/\log M_n$ differs from the average at $k=\pi(n)$ by a quantity tending to zero uniformly over all $H$.
 \end{theorem}
 
-To state the effective consequence, call a subgroup computable in this presentation if its finite images modulo $L_n$ are uniformly computable finite sets. This agrees with computability of its pruned inverse-system tree with its branching supplied. A computable element is specified by an algorithm for its residue modulo any positive integer. A real is left-$\Sigma^0_2$ or left-$\Pi^0_2$ according to the arithmetical complexity of its strict lower rational cut.
+In this presentation a computable element can equivalently be specified by an algorithm for its residue modulo every positive integer.
 
 \begin{theorem}\label{spectrum}
-The pairs $(\HD H,\PD H)$ for computable closed $H\le\Zh^d$ are precisely
-\[
- \{(a,b):0\le a\le b\le1,\quad
-       a\text{ is left-}\Sigma^0_2,\quad b\text{ is left-}\Pi^0_2\}.
-\]
+The pairs $(\HD H,\PD H)$ for computable closed $H\le\Zh^d$ are precisely $\mathcal E$.
 Every pair occurs for a computably isomorphic copy of $\Zh^d$ generated topologically by $d$ explicitly computable elements once a computable set of the required densities is given. In particular, already for $d=1$ the same list applies with both ambient group and witnessing subgroup generated by one computable element.
 \end{theorem}
 
@@ -89,12 +102,12 @@ By the prime number theorem,
 \[
  \psi(n)\sim\vartheta(n)\sim\pi(n)\log n\sim n .
 \]
-Lemma~\ref{higher} therefore replaces $\log h_n$ by the prime-weighted first-layer sum with error $o(dn)$ uniformly in $H$. To remove the weights observe that
+Lemma~\ref{higher} therefore replaces $\log h_n$ by the prime-weighted sum from the first layers with error $o(dn)$ uniformly in $H$. To remove the weights observe that
 \[
  0\le\sum_{p\le n}r_p(H)(\log n-\log p)
       \le d\,\bigl(\pi(n)\log n-\vartheta(n)\bigr)=o(dn).
 \]
-Divide by $d\psi(n)$ and replace $\pi(n)\log n/\psi(n)$ by its limit $1$; the unweighted averages are bounded by $1$. This establishes the uniform approximation. Every positive integer occurs as $\pi(n)$, so its lower and upper limits give exactly the two limits in \eqref{tree}.
+Divide by $d\psi(n)$ and replace $\pi(n)\log n/\psi(n)$ by its limit $1$. The unweighted averages are bounded by $1$. This establishes the uniform approximation. Every positive integer occurs as $\pi(n)$, so its lower and upper limits give exactly the two limits in \eqref{tree}.
 \end{proof}
 
 \section{Computable copies with a prescribed dimension pair}
@@ -109,7 +122,7 @@ Multiplication by $u_S$ is injective, since each $\Z_p$ is an integral domain an
 If $S$ is computable, factor any requested modulus into prime powers, decide the finitely many memberships, and combine the required coordinates by the Chinese remainder theorem. This computes the multiplier, its finite images, and the $d$ topological generators $u_S e_1,\ldots,u_S e_d$. To invert a multiplication by $p$ on its image modulo $p^k$, read the input modulo $p^{k+1}$, take its representative divisible by $p$, and divide by $p$. Coordinates with multiplier $1$ require no division. This gives an effective inverse on the image even when its ambient metric dimension is zero.
 
 \begin{proof}[Proof of Theorem~\ref{spectrum}]
-For a computable $H$, the integers $r_{p_i}(H)$ are uniformly computable: reduce its known finite image at level $p_i$ further modulo $p_i$ and compute the dimension there. Form a computable set of ordinary integers in successive blocks of length $d$, using the first $r_{p_i}(H)$ positions of block $i$. Its densities at block ends are exactly the averages in Theorem~\ref{rank}; moving within a block has vanishing effect on the density. Downey, Jockusch and Schupp identify the joint lower and upper densities of computable sets as exactly the pairs asserted in the theorem \cite[Corollary 5.5]{djs}. This proves the upper constraint, including when the two endpoints agree. For the converse take a computable $S$ having the two prescribed densities from that same result and apply the multiplication construction above.
+For a computable $H$, the integers $r_{p_i}(H)$ are uniformly computable. Reduce its known finite image at level $p_i$ further modulo $p_i$ and compute the dimension there. Form a computable set of ordinary integers in successive blocks of length $d$, using the first $r_{p_i}(H)$ positions of block $i$. Its densities at block ends are exactly the averages in Theorem~\ref{rank}; moving within a block has vanishing effect on the density. Downey, Jockusch and Schupp identify the joint lower and upper densities of computable sets as exactly the pairs asserted in the theorem \cite[Corollary 5.5]{djs}. This proves the upper constraint, including when the two endpoints agree. For the converse take a computable $S$ having the two prescribed densities from that same result and apply the multiplication construction above.
 \end{proof}
 
 The finite-image upper constraint also holds for every subgroup topologically generated by an arbitrary finite tuple of computable elements. To compute its image in a finite quotient, compute the residues of the tuple and close this finite subset under the group operations. Thus in this setting supplying topological generators never enlarges the spectrum, and the special witnesses above attain all of it.
@@ -133,7 +146,242 @@ Take $H=H_S$ and $K=H_{\N_{>0}\setminus S}$. At each prime one factor is $\Z_p^d
 
 For example choose a computable $S$ with lower density zero and upper density one, by using alternating occupied and empty blocks each much longer than all the preceding blocks together. Then $H$ and $K$ both have Hausdorff dimension zero and packing dimension one, their sum is all of $G$, and their intersection has both dimensions zero. All three subgroups are copies of the same topological group. The difference is visible in the first residue field at each prime. Deeper powers govern finer arithmetic information about a closed subgroup but contribute a uniformly vanishing fraction of its logarithmic size in this filtration.
 
-\noindent\textbf{Acknowledgment.} Astra, an OpenAI system, developed the prime-rank construction, checked the related literature and prepared the mathematical draft in collaboration with the author.
+\section{A module at a single prime}\label{bank}
+
+Fix $p$. Write $V$ for the product of copies of $\F_p$ indexed by the following symbols. We use each symbol also for its unit vector. All indices are nonnegative integers, with $0\le j\le i$ in the middle row only. The second column assigns a degree.
+\[
+\begin{array}{c|l}
+ A_i^{a,b} & i+a+b\\
+ B_{i,j}^{a,b} & i+j+1+a+b\\
+ C_{i,j,k}^{a,b} & 2i+2+j+k+a+b
+\end{array}
+\]
+Let $V_n$ be the closed span of the vectors of degree at least $n$. Only finitely many coordinates have degree below $n$. We omit $a,b$ when both vanish or when the operations leave them unchanged.
+
+Define continuous linear operators as follows. Unlisted images in the table are zero.
+\[
+\begin{aligned}
+ X A_i &= A_{i+1},&
+ X B_{i,j}&=B_{i,j+1}\quad(j<i),&
+ X C_{i,j,k}&=C_{i,j+1,k},\\
+ Y A_i &= B_{i,0},&
+ Y B_{i,i}&=C_{i,0,0},&
+ Z C_{i,j,k}&=C_{i,j,k+1}.
+\end{aligned}
+\]
+Two more operators $U$ and $R$ increase $a$ and $b$, respectively, by one everywhere. Each output entry uses at most one input entry for each operator. Every nonzero step raises degree by exactly one. The operators $X,Z$ commute, and $U,R$ commute with everything. For $T$ among these five operators, $1+T$ is invertible by the degree filtration. Write $x,y,z,u,r$ for the corresponding group elements in the construction below.
+
+The vector $e=A_0$ reaches every unit vector of degree $d$ in $d$ steps. To reach $C_{i,j,k}^{a,b}$ first take $X^i$, then $Y$, then $X^i$, then $Y$, and finally the four shifts $X^j,Z^k,U^a,R^b$. Truncating the first part of this path gives the two earlier rows. For any $S\subseteq\N$ put
+\[
+ v_S=\sum_{i\in S} B_{i,0}.
+\]
+The sum is convergent in the product topology. For every $i$,
+\begin{equation}\label{read}
+ YX^i v_S={\bf1}_S(i)C_{i,0,0}.
+\end{equation}
+Shorter rows have already been killed by $X$. On longer rows the operator $Y$ still vanishes. Also, the closed span of the middle and last rows with first index in $S$ is invariant under all five operators and their associated group actions, including inverses. This prevents unwanted indices from appearing.
+
+\subsection{A small acting group}
+
+We need an effective acting group whose own finite quotients will make a negligible contribution. We give it separately so that kernels of finite representations need never be guessed.
+
+Let $D$ and $E$ be copies of $\Z_p^2$ with respective generators $x,z$ and $u,r$. For $h\ge1$ let $Q_h=(\Z/p^h\Z)^2$, and form $N_h$ on generators $y_g$ indexed by $g\in Q_h$, free subject to nilpotency class at most two, exponent dividing $p^2$ and commutator exponent dividing $p$. With $s=|Q_h|$, collecting generators and central commutators gives order at most $p^{2s+\binom{s}{2}}$. These groups are computable uniformly. For example, enumerate all tables up to that bound satisfying the identities, with all marked $s$-tuples, and take the subgroup generated by the corresponding diagonal tuple in their product. Every marked subgroup occurs, which proves the asserted universal property also at $p=2$.
+
+Translation on $Q_h$ permutes the generators. Reduction of labels gives surjective equivariant bonding maps. Write
+\[
+ N=\varprojlim N_h,\qquad L=(N\rtimes D)\times E,\qquad B=V\rtimes L.
+\]
+For $g\in D$ the coherent generator $y_g$ is the translate of $y=y_0$. The orbit of $y$ generates $N$ since it generates every finite image. Thus $L$ is generated by $x,z,y,u,r$.
+
+On $V$ use the action specified above, with $y_g$ acting as the conjugate of $1+Y$ by $g$. To verify this, work modulo $V_n$. For $p^h\ge n$ the action of $D$ and $E$ factors through $Q_h$ on each factor, since $(1+T)^{p^h}=1+T^{p^h}$. Every conjugate of $Y$ under $D$ moves the first row to the second, the second to the third, and kills the third. Any product of three such conjugates vanishes. In the nonunital algebra $J$ they generate we have $J^3=0$. Hence $1+J$ has class at most two, commutators in $1+J^2$ of exponent dividing $p$, and exponent dividing $p^2$. These are the bounds needed to map $N_h$ into the automorphisms of $V/V_n$. The maps respect bonding and translation, and $E$ commutes with their images. This gives the action. Taking the finite quotients $(V/V_h)\rtimes ((N_h\rtimes Q_h)\times Q_h)$ now exhibits $B$ as a computable pro-$p$ group. It is soluble of derived length at most four.
+
+For an element $\ell$ acting by $1+T$, the commutator $\ell v\ell^{-1}v^{-1}$ with an additive vector is $Tv$. Thus the paths from $e$ prove that $B$ is generated by $e$ and the five displayed generators of $L$.
+
+\subsection{The cost of the action}
+
+For any pro-$p$ group $A$ we use
+\[
+ P_1(A)=A,\qquad P_{i+1}(A)=P_i(A)^p[P_i(A),A],\qquad
+ D_i(A)=\prod_{j p^s\ge i}\gamma_j(A)^{p^s}.
+\]
+Here $j\ge1$, $s\ge0$, $\gamma_j$ is the lower central series, and the product denotes the closed group generated by the indicated powers. We use $D_i$ for the Jennings--Zassenhaus series, distinct from the acting factor $D$. Both series contain $\gamma_i(A)$. We check the finite-stage kernels for both series directly.
+
+\begin{lemma}\label{action}
+For $T=P$ or $D_\bullet$ one has
+\[
+ \log_p[L:T_m(L)]=O(m^4).
+\]
+The finite image $L/T_m(L)$ can be computed uniformly in $m$.
+\end{lemma}
+\begin{proof}
+In either quotient all elements have exponent dividing $p^m$. Thus the images of $x,z,u,r$ contribute at most $4m$ to the logarithm. Conjugation identifies the labels of $y_g$ modulo $p^m D$. The kernel of $N\to N_m$ is the closed normal subgroup generated by identifications of labels in the same class. Indeed, in each higher stage imposing these identifications gives $N_m$ by freeness, and the inverse images of the identifications come from coherent labels. It follows that both quotients of $L$ factor through the explicitly finite group
+\[
+ L[m]=(N_m\rtimes Q_m)\times Q_m .
+\]
+Computing the series there gives the claimed quotient by functoriality under surjections. In the dimension series it suffices to use powers with exponent less than the group exponent and commutators up to the nilpotency class.
+
+Let $F$ be the image of $N$ in either quotient. Its abelianization is a cyclic module over $(\Z/p^2\Z)[Q_m]$ generated by the image of $y$. A product of $m$ operators of the form $x-1$ or $z-1$ vanishes there, since it represents an iterated commutator of length $m+1$. Consequently the monomials $(x-1)^i(z-1)^j$ with $i,j<m$ suffice to span the orbit, by expanding nonnegative powers of $x,z$. Choose at most $m^2$ lifts spanning $F/F'$. Their pairwise commutators generate $F'$ since the commutator is central and bilinear on the abelianization. Hence
+\[
+ \log_p|F|\le 2m^2+\binom{m^2}{2}.
+\]
+This proves the bound.
+\end{proof}
+
+\section{Keeping the filtration under a cyclic permutation}
+
+Choose a power $m$ of $p$ with $m>18$. Put $I=\Z/m\Z$ and
+\[
+ W=B^I\rtimes\langle t\rangle,\quad |t|=m,\qquad
+ \mathcal V=V^I,\qquad \Lambda=L^I\rtimes\langle t\rangle .
+\]
+Conjugation by $t$ moves each copy one position forward. The six generators of one copy of $B$, together with $t$, generate $W=\mathcal V\rtimes\Lambda$. It is soluble of derived length at most five. The choice of a $p$-power allows us to compute exactly how the new commutators change the weights.
+
+\begin{lemma}\label{wscale}
+For either series $T$, one has
+\[
+ T_{mn+1}(W)\cap\mathcal V=V_n^I,\qquad
+ T_{mn+1}(W)= V_n^I\rtimes T_{mn+1}(\Lambda).
+\]
+Moreover $\log_p[\Lambda:T_{mn+1}(\Lambda)]=O((n+1)^4)$.
+\end{lemma}
+\begin{proof}
+On the multiplicity space $\F_p^I$, the shift acts by multiplication by $t$ in the regular representation
+\[
+ \F_p[t]/(t^m-1)=\F_p[t]/((t-1)^m).
+\]
+For a unit vector $v$ of degree $d$ in $V$ let $v[0]$ denote the vector in copy zero. Give $(t-1)^j v[0]$ weight $md+j$, $0\le j<m$. These are bases in each finite multiplicity space. Denote the tails of weight at least $i$ by $F_i$, so $F_{mn}=V_n^I$. The difference $t-1$ raises weight by at least one. An element of $L^I$ minus the identity sends base degree $d$ into degrees at least $d+1$, even if it mixes the multiplicity basis. Since $md+m-1<m(d+1)$, it too raises weight by at least one. These properties pass to all of $\Lambda$ by continuity.
+
+For $i\ge1$, let $\mathcal J_i$ consist of continuous linear operators sending $F_a$ into $F_{a+i}$ for every $a\ge0$. Products satisfy $\mathcal J_i\mathcal J_j\subseteq\mathcal J_{i+j}$. Define
+\[
+ E_i=\{(v,s)\in W:v\in F_{i-1},\ s-1\in\mathcal J_i\},
+\]
+where $s$ is interpreted as an operator. These are closed subgroups because the action and its inverse preserve all tails. We have
+\[
+ E_1=W,\qquad [E_i,E_j]\le E_{i+j},\qquad E_i^p\le E_{pi}.
+\]
+Indeed, the linear parts commute modulo $\mathcal J_{i+j}$ by the product rule. The translation parts in the two product orders differ by $(s-1)w-(s'-1)v\in F_{i+j-1}$ for $(v,s)\in E_i$, $(w,s')\in E_j$. When taking the quotient of the two products, the additional action of the linear commutator changes a vector only in $F_{i+j}$. For powers use
+\[
+ s^p-1=(s-1)^p,\qquad (1+s+\cdots+s^{p-1})v=(s-1)^{p-1}v.
+\]
+It follows by the recursion for $P$ and the product formula defining $D_\bullet$ that $T_i(W)\le E_i$ for either series.
+
+For the opposite inclusion on $\mathcal V$, every unit vector of base degree $d$ in one copy belongs to $\gamma_{md+1}(W)$. This is true for $d=0$. Given a step $v\mapsto T v$ in the construction of Section~\ref{bank}, take $m-1$ commutators of the single-copy $v$ with $t$. Since
+\[
+ (t-1)^{m-1}=1+t+\cdots+t^{m-1}
+ \quad\text{in }\F_p[t],
+\]
+the result is the diagonal vector with entry $v$. One further commutator with the element acting as $1+T$ in just one copy gives precisely the desired $Tv$ in that copy. This proves the assertion by induction and yields $V_n^I\le\gamma_{mn+1}(W)$ by closure.
+
+The splitting follows by projection onto $\Lambda$ and the inclusion of the section, since both series are functorial. Finally $T_\ell(L)^I\le T_\ell(\Lambda)$ by the coordinate embeddings. The last estimate follows from Lemma~\ref{action} and the fixed order $m$ of the permutation group.
+\end{proof}
+
+These series give computable inverse systems with the topology of $W$. For level $\ell$, take the finite quotient obtained by replacing $V$ by $V_\ell^{*}=V/V_\ell$ and $L$ by $L[\ell]$ in each copy, retaining the shift. The action descends as $p^\ell\ge\ell$. The kernel on $V^I$ lies in $\gamma_{m\ell+1}(W)$ by the proof above. The kernel on $L^I$ lies in $T_\ell(L)^I$ by Lemma~\ref{action}. Thus one computes the precise level-$\ell$ quotient by computing $T_\ell$ in the finite table. The bonding maps are induced by reduction. Conversely in every finite $p$-quotient the series terminate. For $P$ this follows by induction using a central subgroup of order $p$ and for $D_\bullet$ by nilpotence and finite exponent. Hence each series is cofinal.
+
+\section{Two generators and the exact count}
+
+Use the representatives $0,\ldots,m-1$ of $I$. Place $v_S$ at position $0$ of a vector $w_S\in B^I$, and the five elements $x,y,z,u,r$ at positions $5,6,7,8,9$ in that order. All other entries are identities. Put
+\[
+ H_S=\langle t,w_S\rangle.
+\]
+For $5\le h\le9$, the supports allowed for $w_S$ and $t^h w_S t^{-h}$ meet in just position $h$. Indeed the shifted block lies in positions $10$ through $18$. Their commutator is the single vector $(g_h-1)v_S$ at position $h$, with $g_h$ the entry there of $w_S$. Powers of $t$ move this vector to any copy. Conjugation by a suitable translate of $w_S$ acts on a vector in that copy by any of the five prescribed operators $1+T$. Hence $H_S$ contains every positive-length product of the five difference operators applied to $v_S$ in any individual copy. This includes $Yv_S$ for $i=0$ as well as $YX^i v_S$ for $i>0$.
+
+Let $C(S)$ be the closed span of all last-row vectors with $i\in S$, and $M(S)$ the closed span of those vectors together with all middle-row vectors of these indices. By \eqref{read}, the last four unrestricted shifts and the support invariance we have
+\begin{equation}\label{sandwich}
+ C(S)^I\le H_S\le M(S)^I\rtimes\Lambda.
+\end{equation}
+The same bounds, with the corresponding set operations, hold for intersections and closed generated joins of any two groups satisfying \eqref{sandwich}. For an intersection take the common coordinates in the two bounds. For a join the lower spaces span the space on the union, and the upper group on the union is closed.
+
+Use the convention $\binom{a}{b}=0$ when $a<b$ for integer $a$ and nonnegative $b$. Below base degree $n$ the last row at $i$ contributes the number of solutions to $j+k+a+b\le n-2i-3$. Thus put
+\[
+ c_n(S)=\sum_{i\in S}\binom{n+1-2i}{4},\qquad c_n=c_n(\N).
+\]
+The first two rows have together $O((n+1)^4)$ coordinates below degree $n$. Write $a_\ell(H)=\log_p[H:H\cap T_\ell(W)]$ and $b_\ell=a_\ell(W)$, suppressing the chosen series. The splitting in Lemma~\ref{wscale} and \eqref{sandwich} give, with a fixed constant $C$ independent of $S$,
+\begin{equation}\label{count}
+ \begin{aligned}
+ 0&\le a_{mn+1}(H_S)-m c_n(S)\le C((n+1)^4),\\
+ 0&\le b_{mn+1}-m c_n\le C((n+1)^4).
+ \end{aligned}
+\end{equation}
+In particular the cost of all the control coordinates has degree at most four. This explains the two extra shifts $U,R$. They increase the dimension of the last row without increasing the number of independent translates of $y$ under $D$.
+
+Set $(Pf)(M)=\sum_{0\le j<M} f(j)$ for a scalar sequence, using $P$ locally for the prefix sum. For $f_S(2i)={\bf1}_S(i)$ and $f_S(2i+1)=0$, repeated summation gives
+\[
+ c_n(S)=(P^5 f_S)(n+2),\qquad P^j{\bf1}(M)=\binom{M}{j}.
+\]
+In fact the coefficient of $f_S(h)$ in $P^5 f_S(M)$ counts strictly increasing four-tuples above $h$ and below $M$. Since $|P f_{\N}(M)-M/2|\le1$, four more summations give
+\begin{equation}\label{vol}
+ c_n=\tfrac12\binom{n+2}{5}+O((n+1)^4).
+\end{equation}
+Thus $b_{m(n+1)+1}-b_{mn+1}=O((n+1)^4)$, and the growth of every subgroup log index between these levels is at most that much. In particular consecutive logarithmic scales have ratio tending to one. The homogeneous-tree formulas used for \eqref{tree} give for both series
+\begin{equation}\label{pair}
+ (\HD H_S,\PD H_S)=
+ \left(\liminf_n\frac{c_n(S)}{c_n},\ \limsup_n\frac{c_n(S)}{c_n}\right).
+\end{equation}
+This holds for every group between the bounds in \eqref{sandwich}.
+
+Even for a general closed subgroup $H$ the two pairs coincide. At level $mn+1$ the two kernels have intersection containing $V_n^I$. Its index in each kernel has logarithm $O((n+1)^4)$, since the two kernels project to subgroups of $\Lambda$ whose indices have that logarithmic bound. Passing from either quotient to their common refinement therefore changes the log size of the image of $H$ by at most $O((n+1)^4)$. Compare with \eqref{vol} and use the intervening-level estimate. Since $W/T_\ell(W)$ has exponent dividing $p^\ell$ and $b_\ell$ has order $\ell^5$, every procyclic subgroup has both dimensions zero.
+
+\section{Prescribing two endpoints after repeated summation}
+
+The passage to a sum of order five creates a potential obstruction. Thin alternating blocks can be almost invisible in the final sum, even when they are easy to detect in a running average. We construct new blocks with a quantitative error bound at every intermediate prefix.
+
+\begin{lemma}\label{round}
+Let $(q_j)_{j\ge0}$ be any sequence in $[0,1]$. There is a set $S\subseteq\N$ such that
+\[
+ \liminf_n\frac{c_n(S)}{c_n}=\liminf_j q_j,\qquad
+ \limsup_n\frac{c_n(S)}{c_n}=\limsup_j q_j .
+\]
+There is a uniform algorithm for $S$ from a sequence of exact rational inputs.
+\end{lemma}
+\begin{proof}
+Put $N_0=0$, $N_{j+1}=(j+2)(N_j+2)+4$, and set $r(h)=q_j$ for $N_j\le h<N_{j+1}$. Let
+\[
+ F(M)=\Big\lfloor\sum_{\substack{0\le h<M\\h\ {\rm even}}}r(h)\Big\rfloor,\qquad
+ f(h)=F(h+1)-F(h).
+\]
+Then $f$ is binary, vanishes at odd indices, and hence is $f_S$ for $S=\{i:f(2i)=1\}$. Each bit uses finitely many inputs. Exact rationals suffice to take the floors.
+
+For any sequence $f$, if $|Pf(h)-ch|\le E$ for $0\le h\le M$, monotonicity and linearity of summation give
+\begin{equation}\label{prefix}
+ \left|P^5 f(M)-c\binom M5\right|\le E\binom M4 .
+\end{equation}
+The same transfer holds for one-sided inequalities. Through the end of block $j$ the discrepancy between $Pf(h)$ and $q_j h/2$ is at most $N_j+2$. Indeed the earlier entries cost at most $N_j$, the count of even positions differs from $h/2$ by at most one, and the floor costs less than one. At $M=N_{j+1}$ the error in \eqref{prefix} divided by $\binom M5$ is at most
+\[
+ (N_j+2)\frac{5}{M-4}=\frac5{j+2}.
+\]
+In combination with \eqref{vol} this shows that $c_{M-2}(S)/c_{M-2}-q_j$ tends to zero at these endpoints.
+
+For an arbitrary $\varepsilon>0$, all sufficiently late $q_j$ lie between
+$a=\max(0,\liminf q_j-\varepsilon)$ and $b=\min(1,\limsup q_j+\varepsilon)$. Keeping the initial segment as a fixed cost gives a constant $E$ with
+\[
+ ah/2-E\le Pf(h)\le bh/2+E\qquad(h\ge0).
+\]
+Apply the two one-sided forms of \eqref{prefix} and divide by \eqref{vol}. All cluster points of the ratios lie in $[a,b]$. Letting $\varepsilon$ decrease to zero, the endpoint calculation gives both equalities.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{single}]
+For a pair in $\mathcal E$, take $q_j$ to be the fraction of a computable set in its first $j+1$ positions, using \cite[Corollary~5.5]{djs}. Lemma~\ref{round} supplies a computable $S$. The vector $v_S$ in any finite quotient requires only finitely many decisions about $S$, so $w_S$ is computable. Equation~\eqref{pair} now proves simultaneous realization. For an unrestricted pair one may simply alternate the two numbers as $q_j$.
+
+Conversely, a computable closed subgroup $H$ has uniformly computable log indices $a_\ell(H), b_\ell$, which here are integers since the quotients are finite $p$-groups. Their ratios, after ignoring the initial trivial terms, form a computable rational sequence. By the characterization of lower and upper densities in \cite[Theorem~5.1 and Corollaries~5.4--5.5]{djs}, its lower and upper limits belong to $\mathcal E$. Equivalently, for a rational $u$ strictly below the lower limit there is a rational $v>u$ below every sufficiently late term. For an irrational upper limit the condition that $u$ lie strictly below it is equivalent to infinitely many terms exceeding $u$. A rational upper limit has a decidable cut. These observations give the two cut complexities directly. The comparison of neighboring scales following \eqref{vol} applies to $H$ as well. The cyclic assertion was established after \eqref{pair}.
+\end{proof}
+
+\begin{corollary}\label{lattice}
+There are two subgroups, each generated by two computable elements, with Hausdorff dimension zero and packing dimension one for both filtrations of $W$, whose intersection has both dimensions zero and whose closed join has both dimensions one.
+\end{corollary}
+\begin{proof}
+Choose $S$ by alternating zero and one in Lemma~\ref{round}. The two subgroups are $H_S,H_{\N\setminus S}$. Their terminal counts add to $c_n$ for every $n$. For the intersection and join apply \eqref{sandwich} with the empty set and the full set, respectively.
+\end{proof}
+
+With two generators the positions of the nonzero entries of one vector control a set of coordinates of order $n^5$. Procyclic subgroups have logarithmic size only $O(n)$ at the same scales.
+
+\section{Scope of the formal proofs}
+The accompanying Lean development has three parts. The result
+\texttt{prime\_rank\_formula} takes the two prime asymptotics and the inequalities for the first and higher layers as hypotheses. It proves the uniform comparison and both extremal limits. The coordinate development proves the identity \eqref{read}, support preservation for iterated differences, the paths from the origin and their degree bound. The theorem \texttt{isolated} proves the single-coordinate commutator calculation in any group. Finally, \texttt{realization} constructs the binary sequence and transfers both limits for every pair of sequences satisfying the stated bounds on their deviations from the repeated sums. For \eqref{count} take depth four, evaluate at $M=n+2$ and divide both log indices by $m$. The finitely many unused initial values may be filled arbitrarily.
+
+The inverse limits, group actions, series computations, counts of coordinates, computability arguments and dimension formulas are established or cited in the text. The formal results do not assert the existence of a profinite group.
+
+\section*{Acknowledgment}
+Astra (OpenAI) developed the prime construction and drafted the first version. For this revision Astra designed the single-prime module and the two-generator construction, derived the estimates, checked the literature, wrote and ran the Lean proofs and prepared the manuscript. The author set the research objective and requested that the precise scope of the verification be made explicit.
 
 \begin{thebibliography}{9}
 \bibitem{workshop} G.~Barmpalias et al., \emph{Open problems in computability theory and descriptive set theory}, 2025, A.~Nies's Problem~16. \href{https://arxiv.org/pdf/2507.03972#page=6}{arXiv:2507.03972}.
@@ -141,5 +389,6 @@ For example choose a computable $S$ with lower density zero and upper density on
 \bibitem{mn} E.~Mayordomo and A.~Nies, \emph{Fractal dimensions and profinite groups}, 2025, Sections~2--3. \href{https://arxiv.org/abs/2502.09995}{arXiv:2502.09995}.
 \bibitem{djs} R.~G.~Downey, C.~G.~Jockusch, Jr., and P.~E.~Schupp, \emph{Asymptotic density and computably enumerable sets}, J.~Math.\ Log.\ \textbf{13} (2013), 1350005. \href{https://arxiv.org/abs/1307.0040}{arXiv:1307.0040}.
 \bibitem{bbkm} I.~Biringer, K.~Bou-Rabee, M.~Kassabov and F.~Matucci, \emph{Intersection growth in groups}, \href{https://arxiv.org/abs/1309.7993}{arXiv:1309.7993}.
+\bibitem{fgu} J.~Fariña-Asategui, O.~Garaialde Ocaña and J.~Uria-Albizuri, \emph{On finitely generated Hausdorff spectra of groups acting on rooted trees}, Theorems B, D and F. \href{https://arxiv.org/abs/2504.11948}{arXiv:2504.11948}.
 \end{thebibliography}
 \end{document}
