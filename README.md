@@ -2,7 +2,7 @@
 
 Zirun Nie · Qiuzhen College, Tsinghua University · Version 2 · 2026-12-13 · [Version 1, 2026-12-06](https://github.com/GhoulRabbit/profinite-integer-dimensions/tree/aa461eaa7d15e5abb8144b0e6a41570fc86867c4)
 
-[Paper page](https://ghoulrabbit.github.io/profinite-integer-dimensions/) · [Full text (PDF)](paper.pdf) · [TeX source](paper.tex) · [Lean proofs](lean/) · [Verification record](lean/verification.txt)
+[Paper page](https://ghoulrabbit.github.io/profinite-integer-dimensions/) · [Full text (PDF)](https://ghoulrabbit.github.io/profinite-integer-dimensions/paper.pdf) · [Repository PDF](paper.pdf) · [TeX source](paper.tex) · [Lean proofs](lean/) · [Verification record](lean/verification.txt)
 
 ## Hausdorff and packing dimensions with computable generators
 
