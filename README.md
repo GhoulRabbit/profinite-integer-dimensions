@@ -2,7 +2,9 @@
 
 Zirun Nie · Qiuzhen College, Tsinghua University · Version 2 · 2026-12-13 · [Version 1, 2026-12-06](https://github.com/GhoulRabbit/profinite-integer-dimensions/tree/aa461eaa7d15e5abb8144b0e6a41570fc86867c4)
 
-[Paper page](https://ghoulrabbit.github.io/profinite-integer-dimensions/) · [Full text (PDF)](https://ghoulrabbit.github.io/profinite-integer-dimensions/paper.pdf) · [Repository PDF](paper.pdf) · [TeX source](paper.tex) · [Lean proofs](lean/) · [Verification record](lean/verification.txt)
+[Paper page](https://ghoulrabbit.github.io/profinite-integer-dimensions/) · [Full text (PDF)](https://ghoulrabbit.github.io/profinite-integer-dimensions/paper.pdf) · [Repository PDF](paper.pdf) · [TeX source](paper.tex) · [Lean proofs](lean/) · [Verification record](lean/verification-4.37.1.json)
+
+**Lean 4.37.1.** [`lean-v4.37.1`](https://github.com/GhoulRabbit/profinite-integer-dimensions/tree/lean-v4.37.1) fixes the proof files and toolchain for this check. See [build instructions](lean/README.md) and the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/profinite-integer-dimensions/tree/95aa80dc0a2572e481da0bb87326840ce18771ce). The manuscript remains at version 2.0. Its statements and the scope of the formalization are unchanged. Historical checksums and version-specific scripts apply to the original snapshot.
 
 ## Hausdorff and packing dimensions with computable generators
 
@@ -22,7 +24,7 @@ Nies 问题 16 的强化形式中，若子群也由有限多个可计算元素�
 
 Lean verifies the comparison of prime averages under the stated asymptotics and layer bounds, the coordinate selection and degree identities, the translated commutator and the transfer of both limits with explicit error assumptions. The inverse systems, group and filtration arguments, effective procedures and geometric dimension formulas are treated in the paper.
 
-Lean 4.19.0 rebuilt all 25 modules in an empty object directory. The verification record reports the axiom dependencies of 105 declarations. [Main file](lean/SpecMain.lean) · [Scope and reproduction](lean/README.md)
+Lean 4.37.1 rebuilt all 25 modules in an empty object directory. The verification record reports the axiom dependencies of 105 declarations. [Main file](lean/SpecMain.lean) · [Scope and reproduction](lean/README.md)
 
 ## Acknowledgment
 

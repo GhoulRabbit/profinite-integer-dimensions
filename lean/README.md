@@ -8,16 +8,28 @@
 
 The arguments relating these quantities to subgroups and geometric dimensions, the computation of the finite quotients, the prime number theorem and the classification of rational cuts are in the paper or its references. The formal development uses real sequences and does not include a Turing-machine coding.
 
-## Reproduction
+## Lean 4.37.1
 
-The toolchain is Lean 4.19.0. The Lake configuration pins mathlib to the commit for v4.19.0. From this directory, with Lean installed through elan and Python 3.10 or later, run
+25 source files compiled with 0 warnings. The [record](verification-4.37.1.json) gives the source hashes, build order, warning counts and dependency revisions. The [toolchain](lean-toolchain) and [Lake configuration](lakefile.toml) fix Lean and [mathlib](https://github.com/leanprover-community/mathlib4/tree/58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf).
+
+The following 5 declarations now depend on `Classical.choice`.
+
+* `DensitySpectrum.isolated`
+* `DensitySpectrum.raises`
+* `DensitySpectrum.reach_deep`
+* `DensitySpectrum.shift_regular`
+* `DensitySpectrum.wall_inc`
+
+100 previously checked axiom sets are unchanged.
+
+The direct build used the default warning policy. The logs were checked separately for warnings. The earlier scripts and verification records refer to Lean 4.19.0. The current run used direct compilation and separate axiom checks.
+
+From this directory, with Elan, Git and Python 3.11 or later installed, run
 
 ```sh
 lake update
 lake exe cache get
-lake build
-lake env python verify.py
+python verify-4.37.1.py
 ```
 
-The final command rebuilds every local module in a fresh object directory with warnings as errors, records SHA-256 hashes and checks the axioms reported for 105 declarations. The [record](verification.txt) allows only propositional extensionality, classical choice and quotient soundness. Neither a prebuilt project object nor an additional mathematical axiom is needed.
-
+The [rebuild script](verify-4.37.1.py) checks the pinned revisions and source hashes, compiles the files in a fresh directory and compares the axiom reports by name. Use `python verify-4.37.1.py --inputs-only` for a source and configuration check without compilation. For the original commands and evidence, check out the [Lean 4.19.0 snapshot](https://github.com/GhoulRabbit/profinite-integer-dimensions/tree/95aa80dc0a2572e481da0bb87326840ce18771ce).

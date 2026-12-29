@@ -30,7 +30,7 @@ theorem isolated (g : ℕ → G) {m k n : ℕ} (hm : 18 < m)
   by_cases e : n = k
   · subst n
     simp [packet,offset,lo,hi]
-  rw [if_neg e]
+  rw [ite_eq_right e]
   by_cases a : n = 0 ∨ (5 ≤ n ∧ n ≤ 9)
   · have b : ¬ (offset m k n = 0 ∨ (5 ≤ offset m k n ∧ offset m k n ≤ 9)) := by
       unfold offset

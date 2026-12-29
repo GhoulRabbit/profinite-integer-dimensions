@@ -1,0 +1,837 @@
+{
+  "auditImports": [
+    "SpecMain.lean"
+  ],
+  "axiomChanges": {
+    "DensitySpectrum.isolated": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "DensitySpectrum.raises": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "DensitySpectrum.reach_deep": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "DensitySpectrum.shift_regular": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "DensitySpectrum.wall_inc": {
+      "new": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "old": [
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "axioms": {
+    "DensitySpectrum.active_shifts": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.along": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.block_fit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.carry_block": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.carry_hi": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.carry_lo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.charge": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.chosen_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.early": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.edge_ratio": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.edge_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.even_count": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.even_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.even_mass": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.exact_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.first_cross": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.fold_mono": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.fold_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.from_origin": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.from_root": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.from_seed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.half_ends": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.half_eventual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.half_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.head_next": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.high_slope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.index_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.index_limit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.isolated": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.layer_high": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.layer_low": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.layer_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.low_slope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.lower_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.mean_cancel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.mean_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.moveA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.moveB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.moveX": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.moveZ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.no_leak": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.no_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.onto_at_top": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.parity_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.pass_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.pass_upper": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.phase_end": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.phase_exact": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.phase_lower": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.pick_binary": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.pick_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.prime_rank_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.pulse_eq": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.raises": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.rank_estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.reach_deep": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.reach_loop": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.reach_trans": [],
+    "DensitySpectrum.reaches": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.realization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.regular_ab": [
+      "propext"
+    ],
+    "DensitySpectrum.repeats": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.runA": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.runB": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.runX": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.runZ": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.same_ends": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.seed_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.select": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.share_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.share_unit": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.shift_index": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.shift_regular": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.smooth_ends": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.smooth_hi": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.smooth_lo": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.stream_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.stretch": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.stretch_blocks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.thick_bits": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.total_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.total_diff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.total_next": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.total_picks": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.uniform_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.upper_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.upper_error": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vanishing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.via_middle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vol_identity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vol_inc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vol_next": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vol_nonneg": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vol_one": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vol_pos": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vol_rec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.vol_zero": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.wait_first": [
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.wait_middle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.wall_cost": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.wall_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.wall_inc": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "DensitySpectrum.xz_comm": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "compilerOptions": [
+    "-j",
+    "1"
+  ],
+  "formalizationTag": "lean-v4.37.1",
+  "format": 1,
+  "lean": "6be762c4573d467cf3159beda61a8e74cc269a36",
+  "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+  "method": "Direct compilation and named axiom queries. The original version-specific wrapper was not run.",
+  "modules": [
+    {
+      "exit": 0,
+      "localImports": [],
+      "path": "SpecLimits.lean",
+      "sha256": "e3133475b57b69eb375c75d2172b5a890382e8afa24006419a67d5128798b316",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecLimits.lean"
+      ],
+      "path": "SpecChange.lean",
+      "sha256": "8e4977aee337a335f8acef474bb2edfcffc5b22bb6bd591c5eb1b34972cec1b7",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecLimits.lean"
+      ],
+      "path": "SpecGrid.lean",
+      "sha256": "36810a71888a904233185eda8a415bb1bcad87caac77ba9210a63d3b1d34c429",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecLimits.lean"
+      ],
+      "path": "SpecWeight.lean",
+      "sha256": "9b4d9d770e9998783dc11eb4203b460c30fcda1b02b909c7bf3267fd2f613503",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecGrid.lean"
+      ],
+      "path": "SpecDepth.lean",
+      "sha256": "60606af4a244e6e3ed0b715a335d911400605e5ddd41d1149d860ce1eca2246d",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecGrid.lean"
+      ],
+      "path": "SpecSelect.lean",
+      "sha256": "ca0ad3e0d4e586bb3cb5145f50e7a812db8f56ef893f17147e5d0df0b5ed09ee",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecWeight.lean"
+      ],
+      "path": "SpecAverage.lean",
+      "sha256": "9235194edb2c99c6df6916e307adbbaa357a86e908f54ea4925c0cc6356595fd",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecWeight.lean"
+      ],
+      "path": "SpecCompare.lean",
+      "sha256": "999dfc3554e958ed30a49e410d036076e54f2ae4ffde9ae83d61b59a194aab34",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecSelect.lean"
+      ],
+      "path": "SpecPulse.lean",
+      "sha256": "87c38db901f58a18f349d8a73991ac9c98525ac91a8b15cfa7f048231581c46e",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecAverage.lean"
+      ],
+      "path": "SpecPad.lean",
+      "sha256": "d45987daf4974e6b59e57bc3abfeccf36223dee897242f201092b0618f16b7f7",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecAverage.lean"
+      ],
+      "path": "SpecSmooth.lean",
+      "sha256": "17cb597b0376f7084c3ed62168f979aff81795121ce840663d3457c52b537d0f",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecChange.lean",
+        "SpecCompare.lean"
+      ],
+      "path": "SpecPrime.lean",
+      "sha256": "21d71da3b2d123c95fc1ba70cd754f53c383647b46cd808f876d572c2f3298b8",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecDepth.lean",
+        "SpecPulse.lean"
+      ],
+      "path": "SpecProduce.lean",
+      "sha256": "c1d1b776b74ffc17238b32a25329e024567812ef1d9374c621e3e515332b3f9f",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecChange.lean",
+        "SpecSmooth.lean"
+      ],
+      "path": "SpecEdge.lean",
+      "sha256": "8f167a7ffadad5c651cb5f9497e26baa899408ddeabb1ffb265dfe5d07bde97a",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecProduce.lean"
+      ],
+      "path": "SpecOrigin.lean",
+      "sha256": "6c339a1ac03ac98a617ee2df07475daed9f4c09286f68ba570bd946ecc3aee10",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecEdge.lean"
+      ],
+      "path": "SpecEndpoints.lean",
+      "sha256": "3140a01945d703334fe53eb50d5d206f9104bb2eeb68529933ff8dbda8e87a7c",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecEdge.lean",
+        "SpecPad.lean"
+      ],
+      "path": "SpecEven.lean",
+      "sha256": "2c892df93287ba60a47948f9d08a2602740120b7a27d061dc4f086ac0b8e0ccb",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecOrigin.lean"
+      ],
+      "path": "SpecOverlap.lean",
+      "sha256": "2a7fa565de3fd969ac9d726a6c56c52a7e1edc7db0fc3f3f53d12f8558cd62ad",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecEven.lean"
+      ],
+      "path": "SpecCarry.lean",
+      "sha256": "125e1d3780c842a462af19566a961715e982bb47a15a34f0f5062affbcade9d9",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecCarry.lean",
+        "SpecEndpoints.lean"
+      ],
+      "path": "SpecWalls.lean",
+      "sha256": "0f72e4d0b6534bffd180195fc0f7bf2521fa0cacd005c086e3f427a4ecf02b9a",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecWalls.lean"
+      ],
+      "path": "SpecStretch.lean",
+      "sha256": "28c0e86f63ef190ccca1929b3e9679dc264bf350391270a81c74ffd67a2fc1b1",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecStretch.lean"
+      ],
+      "path": "SpecNormalize.lean",
+      "sha256": "e765fd0b42491272b6aeaae1af3952bd2f71835b73dda5d05a505b5fee38a543",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecNormalize.lean"
+      ],
+      "path": "SpecRemainder.lean",
+      "sha256": "cb0c35d350bd672e2dd533dbea46cbd20019979e49052ff793ac249c87ca4a13",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecNormalize.lean"
+      ],
+      "path": "SpecTransfer.lean",
+      "sha256": "e988a59ad39c01b73d98e5377e184dabfcec2e934ac0ef9c0e0362b700c0423b",
+      "warnings": 0
+    },
+    {
+      "exit": 0,
+      "localImports": [
+        "SpecOverlap.lean",
+        "SpecPrime.lean",
+        "SpecRemainder.lean",
+        "SpecTransfer.lean"
+      ],
+      "path": "SpecMain.lean",
+      "sha256": "f5c88568b5056d62c08e7d1aa4e0d3a6016efecbe4ca1836494e21b98db986f1",
+      "warnings": 0
+    }
+  ],
+  "packages": {
+    "Cli": "34f029c3662d55f9d83b8231c636030769aaa555",
+    "LeanSearchClient": "bb1df0f7eae8bd95584b37b5f6bd33c6440d2e3c",
+    "Qq": "18f91fdfbd847b5caa9f53cab0431d61a070bb7e",
+    "aesop": "ca855b22e68cfea2e5c1c10cc7df40ed293e1cc2",
+    "batteries": "18769424d1fbdc9c879be31a1c59d2f3aa5622b1",
+    "importGraph": "f0ec96a5dd1e6b3bc30b24b8d4a8654f44400fb4",
+    "mathlib": "58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf",
+    "plausible": "a8bf4891aaf66ddc65658bd750547a9bf92d24e9",
+    "proofwidgets": "b73b2425e20b658d63cd5ae2ed30be6348834470"
+  },
+  "paperVersion": "2.0",
+  "previousCommit": "95aa80dc0a2572e481da0bb87326840ce18771ce",
+  "priorAxiomCount": 105,
+  "scope": "Compilation of the listed Lean sources. See README.md for the scope of the proofs.",
+  "sourceFiles": 25,
+  "warningCount": 0
+}

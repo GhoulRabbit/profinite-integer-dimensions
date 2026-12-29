@@ -21,7 +21,7 @@ theorem runX (n : ℕ) :
 
 theorem moveZ :
     stepZ (atom i j k a b c) = atom i j (k+1) a b c := by
-  simp only [stepZ,atom,ite_self]
+  simp only [stepZ,atom]
   congr 1
   funext t u v x y
   split_ifs <;> first | rfl | omega

@@ -30,7 +30,6 @@ theorem wall_cost (d : ℕ) :
   push_cast
   rw [add_sub_cancel_right]
   field_simp
-  ring
 
 theorem reaches (d n : ℕ) : ∃ j, n < walls d (j+1) :=
   ⟨n,(Nat.lt_succ_self _).trans_le ((wall_inc d).id_le _)⟩

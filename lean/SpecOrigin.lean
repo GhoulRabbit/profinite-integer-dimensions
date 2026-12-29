@@ -52,7 +52,7 @@ theorem from_origin (c : F) (i j k a b : ℕ) :
     Reach (startLamp c) (2*i+j+k+a+b+2) (atom i j k a b c) := by
   have r := reach_trans (via_middle c i) (from_seed (singleton i c) i j k a b)
   rw [show 2*i+j+k+a+b+2 = i+1+(i+1+j+k+a+b) by omega]
-  simpa only [singleton,if_true] using r
+  simpa only [singleton,ite_true] using r
 
 theorem exact_cost (c : F) (i j k a b n : ℕ) (hc : c ≠ 0)
     (h : Reach (startLamp c) n (atom i j k a b c)) : n ≤ 2*i+j+k+a+b+2 := by

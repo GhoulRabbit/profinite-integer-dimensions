@@ -15,7 +15,7 @@ def signal (f : ℕ → F) (n : ℕ) := stepX^[n] (seed f)
 
 theorem seed_support (f : ℕ → F) :
     Supports {i | f i ≠ 0} (seed f) ∧ Regular (seed f) := by
-  simp only [Supports, Regular, seed, mem_setOf_eq, not_not]
+  simp only [Supports, Regular, seed, Set.mem_ofPred_eq, not_not]
   refine ⟨⟨by simp,?_,by simp⟩,?_⟩
   · intro i j a b h
     simp [h]

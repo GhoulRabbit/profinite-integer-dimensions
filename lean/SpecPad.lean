@@ -38,7 +38,7 @@ theorem pick_binary (a : ∀ n, 0 ≤ r n ∧ r n ≤ 1) (n : ℕ) :
   have lo := Int.floor_mono (show total (thick r) n ≤ total (thick r) (n+1) by
     rw [total_next]; exact le_add_of_nonneg_right u.1)
   have hi := Int.floor_mono (show total (thick r) (n+1) ≤ total (thick r) n + 1 by
-    rw [total_next]; exact add_le_add_left u.2 _)
+    rw [total_next]; exact add_le_add_right u.2 _)
   rw [Int.floor_add_one] at hi
   unfold picks sums
   rcases (show ⌊total (thick r) (n+1)⌋ = ⌊total (thick r) n⌋ ∨
